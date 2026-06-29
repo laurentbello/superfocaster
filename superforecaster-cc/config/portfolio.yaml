@@ -1,0 +1,716 @@
+# Portfolio Registry — Laurent Bello / Fundo Bello
+# Last updated: 2026-06-25
+# Format: thesis_pillars, break_signals, strengthen_signals, cap_audit, current_verdict
+
+meta:
+  hurdle_irr: 10
+  target_irr: 15
+  positions_target: 20-25
+  philosophy: "Nomad/Sleep scale-economies-shared · Akre three-legged stool · TCI pricing power"
+
+# ============================================================
+# CORE HOLDINGS — ACTIVE
+# ============================================================
+
+positions:
+
+  visa:
+    name: Visa Inc.
+    ticker: V
+    status: active
+    weight_approx: 5-6
+    stage: maturity
+    entry_approx: 300  # April 2026 add
+    verdict: HOLD
+    base_irr: 13
+    thesis_pillars:
+      - Network effects: 4B+ cards, 80M+ merchants — two-sided moat compounds with each new node
+      - Pricing power: ~0.1% take rate on $15T+ annual volume; price increases absorbed with minimal pushback
+      - Asset-light model: negative working capital, >50% NOPAT margin, minimal capex
+      - Duopoly with Mastercard insulates from new entrants at scale
+    break_signals:
+      - VantageScore achieves >10% lender adoption within 36 months
+      - Real-time payment rail (FedNow/RTP) captures >15% consumer P2P volume displacing card
+      - ROIIC on new verticals (crypto, B2B, Visa Direct) below 15% for 2 consecutive years
+      - Regulatory unbundling of network and processing in major market (US or EU)
+    strengthen_signals:
+      - Cross-border volume growth re-accelerates above 20% YoY
+      - Value-added services revenue exceeds 30% of total net revenue
+      - New flow (B2B, government disbursements) monetisation begins contributing meaningfully
+    cap_audit:
+      sector_fade: 0.13  # Consumer services proxy
+      company_fade_adj: better
+      company_fade_rationale: Network effects + duopoly + negative working capital = structural moat
+      cap_break_signals:
+        - VantageScore adoption threshold (see break_signals)
+        - Real-time payment substitution threshold (see break_signals)
+        - ROIIC degradation on new verticals (see break_signals)
+
+  mastercard:
+    name: Mastercard Inc.
+    ticker: MA
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: HOLD
+    base_irr: 13
+    thesis_pillars:
+      - Same network moat as Visa; duopoly partner not competitor at macro level
+      - Services segment (Verizon, Cyrptocurrency analytics, consulting) growing faster than core
+      - International exposure slightly higher than Visa — more runway in emerging markets
+    break_signals:
+      - Same as Visa (network substitution, regulatory unbundling)
+      - Services segment growth decelerates below 10% for 2 consecutive years
+    strengthen_signals:
+      - Same as Visa
+    cap_audit:
+      sector_fade: 0.13
+      company_fade_adj: better
+      company_fade_rationale: Identical structural moat to Visa
+
+  spgi:
+    name: S&P Global Inc.
+    ticker: SPGI
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: HOLD
+    base_irr: 13
+    current_event: "MBGL (Mobility) spin-off listing June 26 2026; regular-way July 1"
+    thesis_pillars:
+      - Ratings oligopoly (S&P + Moody's) — issuer-pay model entrenched, switching cost near-infinite
+      - Market Intelligence and Commodity Insights data flywheels compound with each new dataset
+      - PBOC/regulatory mandates in most jurisdictions require rated paper → structural demand
+    break_signals:
+      - EU or US regulation mandating rating agency rotation or unbundling
+      - MBGL (Mobility spin) captures >20% of SPGI's mobility data clients post-listing
+      - Market Intelligence organic growth decelerates below 6% for 2 consecutive years
+      - Alternative data vendors achieve price parity on core financial indices
+    strengthen_signals:
+      - RemainCo re-rates post-MBGL spin (thesis: spin reveals undervalued core)
+      - Commodity Insights pricing power demonstrated via >8% price increases sustained
+      - Vitality Index (new product revenue) accelerates above 10% of total
+    cap_audit:
+      sector_fade: 0.22  # Software & Services
+      company_fade_adj: better
+      company_fade_rationale: Regulatory oligopoly + switching costs + data flywheel = above-sector durability
+      cap_break_signals:
+        - Regulatory unbundling (see break_signals)
+        - MBGL client loss threshold (see break_signals)
+
+  moodys:
+    name: Moody's Corporation
+    ticker: MCO
+    status: active
+    weight_approx: 3-4
+    stage: maturity
+    verdict: HOLD
+    base_irr: 12
+    thesis_pillars:
+      - Ratings duopoly partner to SPGI; same structural moat
+      - Moody's Analytics (MA segment) growing mid-teens; KYC/risk data subscription model
+    break_signals:
+      - Same regulatory unbundling risk as SPGI
+      - MA segment organic growth falls below 8% for 2 years
+    cap_audit:
+      sector_fade: 0.22
+      company_fade_adj: better
+      company_fade_rationale: Same as SPGI
+
+  alphabet:
+    name: Alphabet Inc.
+    ticker: GOOGL
+    status: active
+    weight_approx: 5-6
+    stage: maturity
+    verdict: HOLD
+    base_irr: 13
+    thesis_pillars:
+      - Search advertising — 90%+ share, AI-enhanced rather than AI-disrupted (near term)
+      - GCP growing 28%+ with strong enterprise pipeline; #3 cloud with differentiated AI infra
+      - YouTube monetisation still underpenetrated vs. TV ad budgets
+      - Waymo optionality — real revenue, not science project
+    break_signals:
+      - Search revenue growth goes negative for 2 consecutive quarters (AI substitution inflecting)
+      - DOJ remedy forces structural separation of Search + Chrome/Android
+      - GCP ROIC falls below AWS/Azure for 3 consecutive quarters
+      - AI Overview click-through rate demonstrably cannibalising query volume at scale
+    strengthen_signals:
+      - GCP wins multi-cloud enterprise deals with committed spend >$1B
+      - YouTube Shorts monetisation reaches parity with TikTok CPM rates
+      - Waymo robotaxi revenue run-rate crosses $1B annualised
+    cap_audit:
+      sector_fade: 0.22  # Communication Services
+      company_fade_adj: in-line
+      company_fade_rationale: Search moat real but AI substitution risk prevents "better" rating
+      cap_break_signals:
+        - Search revenue negative growth (see break_signals)
+        - DOJ structural separation (see break_signals)
+
+  meta:
+    name: Meta Platforms Inc.
+    ticker: META
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: HOLD
+    base_irr: 13
+    thesis_pillars:
+      - Facebook/Instagram/WhatsApp — 3.3B+ DAP; unmatched social graph depth
+      - Advantage+ AI ad targeting compounding advertiser ROI → pricing power
+      - WhatsApp monetisation (Business API, payments) early innings — large TAM
+    break_signals:
+      - DAP declines YoY across core apps for 2 consecutive quarters
+      - EU DMA enforcement forces algorithmic feed separation (monetisation impact >10%)
+      - Reality Labs losses exceed $20B annually with no commercial pathway visible
+      - Regulatory forced divestiture of Instagram or WhatsApp
+    strengthen_signals:
+      - WhatsApp Business revenue crosses $5B annualised
+      - Threads achieves meaningful advertiser adoption (>5% of Instagram CPM rates)
+      - AI assistant integration drives measurable engagement increase
+    cap_audit:
+      sector_fade: 0.22
+      company_fade_adj: in-line
+      company_fade_rationale: Scale moat real; regulatory and competitive risks keep at sector rate
+
+  amazon:
+    name: Amazon.com Inc.
+    ticker: AMZN
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: HOLD
+    base_irr: 13
+    thesis_pillars:
+      - AWS — #1 cloud, 60%+ operating profit contribution, switching costs near-infinite for enterprise
+      - Prime flywheel — logistics + content + retail creates multi-dimensional lock-in
+      - Advertising — highest-intent ad inventory in existence, 20%+ growth, high-margin
+    break_signals:
+      - AWS revenue growth decelerates below 15% for 2 consecutive years
+      - Azure/GCP combined market share exceeds AWS for first time
+      - FTC structural breakup order upheld on appeal
+    strengthen_signals:
+      - AWS operating margin expands above 40%
+      - Advertising revenue exceeds $75B annualised (becoming a top-3 ad platform)
+    cap_audit:
+      sector_fade: 0.18  # Consumer Discretionary
+      company_fade_adj: better
+      company_fade_rationale: AWS switching costs + Prime flywheel = multi-decade moat
+
+  microsoft:
+    name: Microsoft Corporation
+    ticker: MSFT
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: HOLD
+    conviction: 5/10
+    base_irr: 11
+    note: "TCI near-liquidation flagged as thesis-drift signal. Hold at 4-5%, no add."
+    thesis_pillars:
+      - Azure cloud — enterprise OS of the AI era; OpenAI integration creates switching cost
+      - Office 365 / M365 — 400M+ seats, Copilot upsell in early innings
+      - GitHub + LinkedIn — data moats compounding with AI training value
+    break_signals:
+      - Azure growth decelerates below 20% for 2 consecutive years
+      - OpenAI relationship deteriorates (competing models erode Azure AI differentiation)
+      - TCI stake falls to near-zero (thesis-drift signal already partially triggered)
+      - Copilot enterprise adoption fails to achieve >20% penetration in M365 base by 2027
+    cap_audit:
+      sector_fade: 0.20  # Information Technology
+      company_fade_adj: better
+      company_fade_rationale: Enterprise lock-in + AI platform position
+      implied_cap_note: "At $370 (March 2026), Mauboussin model implied 17-18 years CAP"
+
+  asml:
+    name: ASML Holding N.V.
+    ticker: ASML
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: TRIM-TO-TARGET
+    base_irr: 12
+    reentry_trigger: "≤€1,150"
+    next_catalyst: "Q2 earnings 2026-07-15"
+    thesis_pillars:
+      - Monopoly on EUV lithography — no substitute technology exists or is near-term viable
+      - High-NA EUV (next generation) — ASML the only supplier, capacity sold out years forward
+      - Installed base services revenue growing — recurring, high-margin, multi-decade duration
+    break_signals:
+      - Competitor (Canon/Nikon) ships high-NA EUV tool to a major logic customer
+      - MATCH Act restrictions halt shipments to Samsung/TSMC Taiwan (not just SMIC)
+      - Advanced packaging achieves node-equivalent density gains without litho scaling for 2+ years
+      - EUV service revenue growth decelerates below 10% (installed base not compounding)
+    strengthen_signals:
+      - High-NA EUV order intake accelerates above guidance
+      - TSMC/Samsung announce High-NA qualification success
+      - MATCH Act scope narrows (China risk decreases)
+    cap_audit:
+      sector_fade: 0.25  # Semiconductors & Equipment
+      company_fade_adj: better
+      company_fade_rationale: Literal monopoly on EUV; decades of installed base lock-in
+      cap_break_signals:
+        - Competitive EUV tool (see break_signals)
+        - MATCH Act geographic scope expansion (see break_signals)
+
+  airbus:
+    name: Airbus SE
+    ticker: AIR
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: HOLD
+    base_irr: 12
+    thesis_pillars:
+      - Duopoly with Boeing — structural, near-permanent; A320neo family dominant
+      - 10+ year production backlog — visibility unmatched in industrial universe
+      - Escalating clause in contracts insulates margins from inflation
+      - Boeing's multi-year quality/certification crisis creates share gain opportunity
+    break_signals:
+      - Production rate guidance cut >15% on any major programme
+      - Boeing MAX recertification + material order share recovery reducing Airbus advantage
+      - Supply chain bottlenecks push delivery timeline beyond 2030 for current backlog
+      - Major aircraft safety incident attributable to Airbus manufacturing defect
+    strengthen_signals:
+      - A321XLR certification and first deliveries (replacing 757 market)
+      - Rate increase to 75/month A320-family confirmed with supplier commitments
+      - Defence segment (Eurofighter, helicopters) wins material new contracts
+    cap_audit:
+      sector_fade: 0.21  # Industrials
+      company_fade_adj: better
+      company_fade_rationale: Duopoly + backlog visibility + Boeing structural weakness
+
+  safran:
+    name: Safran SA
+    ticker: SAF
+    status: active
+    weight_approx: 2-3
+    stage: maturity
+    verdict: HOLD
+    base_irr: 11
+    note: "Borderline IRR at current prices. Six-tab model built. No add trigger defined yet."
+    thesis_pillars:
+      - LEAP engine services — aftermarket revenue compounds for 25+ year engine life
+      - CFM International (50/50 with GE Aerospace) — sole engine for A320neo and 737MAX
+      - Nacelles and landing gear — proprietary, long-cycle aftermarket
+    break_signals:
+      - CFM partnership dissolved or restructured unfavourably
+      - LEAP shop visit rates materially below forecast (engine durability better than modelled → less aftermarket)
+      - Next-generation propulsion (hydrogen, hybrid-electric) achieves commercial breakthrough faster than 2040
+    cap_audit:
+      sector_fade: 0.21  # Industrials
+      company_fade_adj: better
+      company_fade_rationale: Aftermarket lock-in on 25-year engine life = unusually long CAP
+
+  vinci:
+    name: VINCI SA
+    ticker: DG
+    status: active
+    weight_approx: 5
+    verdict: FULL_WEIGHT_NO_ADD
+    note: "HARD GUARDRAIL: Full weight as of June 2026. No further buying under any circumstance without explicit re-underwrite decision by Laurent."
+    base_irr: 11
+    thesis_pillars:
+      - Concessions portfolio (motorways, airports) — inflation-linked, multi-decade regulated returns
+      - VINCI Energies and Cobra IS — beneficiary of energy transition capex
+      - Construction backlog provides earnings visibility
+    break_signals:
+      - French government nationalises motorway concessions at below-NAV price
+      - Concession WACC resets materially lower in next regulatory review (margin compression)
+      - VINCI Energies organic growth decelerates below 5% for 2 years
+    cap_audit:
+      sector_fade: 0.21  # Industrials
+      company_fade_adj: in-line
+      company_fade_rationale: Regulated concessions durable but not moat-widening
+
+  aena:
+    name: Aena S.M.E. SA
+    ticker: AENA
+    status: active
+    weight_approx: 2
+    stage: maturity
+    verdict: HOLD
+    base_irr: 11
+    next_catalyst: "DORA III Council of Ministers — September 2026"
+    thesis_pillars:
+      - Monopoly Spanish airport operator — regulatory asset, not commodity
+      - Traffic recovery structural (post-COVID still below peak in some categories)
+      - Commercial revenues (retail, parking) higher-margin and growing faster than aeronautical
+    break_signals:
+      - DORA III final WACC set below 7.0% (CNMC bear case materialises)
+      - Traffic stalls at <95% of 2019 peak for 2 consecutive years
+      - Aeronautical revenue growth negative post-DORA III implementation
+    strengthen_signals:
+      - DORA III WACC set at or above Aena's proposed level
+      - International airport JV (Brazil, Colombia) delivers above-modelled returns
+    cap_audit:
+      sector_fade: 0.21
+      company_fade_adj: in-line
+      company_fade_rationale: Regulated asset; DORA III uncertainty caps upside visibility
+
+  ferrovial:
+    name: Ferrovial SE
+    ticker: FER
+    status: active
+    weight_approx: 2-3
+    stage: maturity
+    verdict: HOLD
+    base_irr: 11
+    thesis_pillars:
+      - 407 ETR (Toronto) — inflation-linked toll road, pricing power above CPI
+      - NTO (North Tarrant Express, Dallas) — growing traffic, ramp maturing
+      - Heathrow stake — regulated UK airport, long duration
+    break_signals:
+      - 407 ETR government buyout or forced rate caps in Ontario
+      - NTO ramp materially below projections by 2027
+    cap_audit:
+      sector_fade: 0.21
+      company_fade_adj: in-line
+
+  cellnex:
+    name: Cellnex Telecom SA
+    ticker: CLNX
+    status: active
+    weight_approx: 2-3
+    stage: growth
+    verdict: HOLD
+    base_irr: 11
+    note: "MNO consolidation risk = thesis stressed not broken. Monitoring."
+    thesis_pillars:
+      - Largest independent tower operator in Europe — tenancy ratios compounding
+      - Long-term MSAs (master service agreements) with MNOs = predictable FCF
+      - Deleveraging path post-acquisition spree
+    break_signals:
+      - MNO consolidation in key market results in forced contract termination/renegotiation
+      - Tenancy ratio fails to reach 1.5x by 2027 in core markets
+      - Leverage fails to decline to <5x Net Debt/EBITDA by YE2026
+    cap_audit:
+      sector_fade: 0.21  # Industrials (infrastructure)
+      company_fade_adj: in-line
+      company_fade_rationale: Tower economics durable but MNO risk prevents "better" rating
+
+  philip_morris:
+    name: Philip Morris International
+    ticker: PM
+    status: active
+    weight_approx: 4-5
+    stage: maturity
+    verdict: HOLD
+    base_irr: 12
+    thesis_pillars:
+      - IQOS flywheel — 25M+ users, growing, high switching cost from device ecosystem
+      - Smoke-free products now >40% of revenue and growing — structural transformation
+      - Pricing power on combustibles funds transition; geography diversification limits single-regulator risk
+    break_signals:
+      - IQOS FDA PMTA authorisation revoked in US
+      - Combustible volume decline accelerates to >8% p.a. for 2 years (outpaces IQOS ramp)
+      - HTPs taxed equivalent to combustibles in 3+ major markets simultaneously
+      - IQOS user growth stalls below 5% for 2 consecutive years
+    strengthen_signals:
+      - IQOS US market share exceeds 5% within 24 months of relaunch
+      - ZYN (nicotine pouches) volume growth re-accelerates above 30%
+    cap_audit:
+      sector_fade: 0.10  # Food, Bev & Tobacco — most durable sector
+      company_fade_adj: better
+      company_fade_rationale: IQOS device ecosystem + pricing power + geographic spread
+
+  berkshire:
+    name: Berkshire Hathaway Inc.
+    ticker: BRK.B
+    status: active
+    weight_approx: 3-4
+    stage: maturity
+    verdict: HOLD
+    base_irr: 10
+    thesis_pillars:
+      - BNSF + BHE — two irreplaceable infrastructure assets with pricing power
+      - Float from insurance operations — ~$170B invested at no cost
+      - Capital allocation — successor (Abel) trained in Buffett tradition
+    break_signals:
+      - BHE wildfire liability materially exceeds reserves (ongoing Montana/California risk)
+      - Capital allocation post-Buffett departs from rational hurdle rate discipline
+      - Succession mismanaged (Abel departure or unexpected)
+    cap_audit:
+      sector_fade: 0.21  # Industrials (infrastructure)
+      company_fade_adj: in-line
+
+  uber:
+    name: Uber Technologies Inc.
+    ticker: UBER
+    status: active
+    weight_approx: 3-4
+    stage: growth
+    verdict: HOLD
+    base_irr: 13
+    note: "Anchor to $8.7B Adj. EBITDA (GAAP net income inflated by $5B DTA release). FY2025 10-K deep-dive completed March 2026."
+    thesis_pillars:
+      - Global ride-hail network — market leader in most cities; driver/rider density moat
+      - Delivery (Uber Eats) — profitable and growing in most markets
+      - Advertising and membership (Uber One) — high-margin, early innings
+    break_signals:
+      - Autonomous vehicle deployment (Waymo, Tesla) displaces >10% of Uber trips in top 10 cities
+      - Regulatory reclassification of drivers to employees in >3 major markets simultaneously
+      - Adj. EBITDA margin fails to expand 100bps+ annually through 2026
+    strengthen_signals:
+      - Uber One membership crosses 30M subscribers
+      - AV partnership (Waymo on Uber platform) scales profitably rather than cannibalising
+    cap_audit:
+      sector_fade: 0.18  # Consumer Discretionary
+      company_fade_adj: in-line
+      company_fade_rationale: Network density moat real but AV disruption risk prevents "better"
+
+  canadian_pacific:
+    name: Canadian Pacific Kansas City
+    ticker: CP
+    status: active
+    weight_approx: 2-3
+    stage: maturity
+    verdict: HOLD
+    base_irr: 11
+    thesis_pillars:
+      - Only single-line railroad connecting Canada, US, and Mexico
+      - USMCA trade flows structurally growing — unique geographic moat
+      - Harrison operating model (precision scheduled railroading) — OR improvement runway
+    break_signals:
+      - USMCA renegotiation materially reduces cross-border trade volumes
+      - STB (Surface Transportation Board) adverse rate decision limiting pricing power
+      - OR improvement stalls above 65% for 2 consecutive years
+    cap_audit:
+      sector_fade: 0.21  # Industrials
+      company_fade_adj: better
+      company_fade_rationale: Geographic monopoly — the only tri-national rail corridor
+
+  air_liquide:
+    name: Air Liquide SA
+    ticker: AI
+    status: active
+    weight_approx: 7-8
+    verdict: OVERWEIGHT_REVIEW
+    note: "Largest mismatch identified in concentration analysis — 7.5% flagged as too much ballast vs. reinvestment engines. Review for trim."
+    base_irr: 10
+    thesis_pillars:
+      - On-site gas supply — 15-20 year take-or-pay contracts; customer switching = plant shutdown
+      - Hydrogen infrastructure buildout optionality
+      - Defensive earnings through cycles
+    break_signals:
+      - Hydrogen economy fails to scale (green H2 cost curve doesn't come down by 2030)
+      - Customer defection from on-site contracts (historically near-zero)
+    cap_audit:
+      sector_fade: 0.21  # Materials/Industrials
+      company_fade_adj: in-line
+      company_fade_rationale: Take-or-pay contracts durable but low-growth = long but low-spread CAP
+
+  linde:
+    name: Linde plc
+    ticker: LIN
+    status: active
+    weight_approx: 2-3
+    stage: maturity
+    verdict: HOLD
+    base_irr: 11
+    thesis_pillars:
+      - Same on-site gas moat as Air Liquide; global leader
+      - Engineering segment (GIST) provides proprietary project capability
+    break_signals:
+      - Same as Air Liquide
+    cap_audit:
+      sector_fade: 0.21
+      company_fade_adj: in-line
+
+  stryker:
+    name: Stryker Corporation
+    ticker: SYK
+    status: active
+    weight_approx: 2-3
+    stage: maturity
+    verdict: HOLD
+    base_irr: 12
+    thesis_pillars:
+      - Surgical robotics (Mako) — installed base creates consumables lock-in
+      - Orthopaedic implants — surgeon preference moat; training dependency
+      - MedSurg equipment — hospital system relationships, long replacement cycles
+    break_signals:
+      - Mako market share stalls vs. Intuitive Surgical robotics expansion into ortho
+      - ASC (ambulatory surgery centre) shift reduces hospital purchasing power for Stryker
+    cap_audit:
+      sector_fade: 0.18  # Health Care
+      company_fade_adj: better
+      company_fade_rationale: Surgeon preference + installed base = above-average durability
+
+  motorola_solutions:
+    name: Motorola Solutions Inc.
+    ticker: MSI
+    status: active
+    weight_approx: 1
+    stage: maturity
+    verdict: HOLD_STARTER
+    base_irr: 12
+    note: "1% starter position. Add trigger pending organic growth confirmation."
+    thesis_pillars:
+      - LMR (land mobile radio) — critical infrastructure for public safety, near-zero churn
+      - Video security (Avigilon, Pelco) and software (CommandCentral) growing fast
+      - Transition from hardware to SaaS recurring revenue = multiple expansion runway
+    break_signals:
+      - Organic revenue growth in Software & Services below 10% for 2 years
+      - Public safety budget cuts materially reduce LMR renewal rates
+    add_trigger: "Organic growth confirmation in Software & Services segment"
+    cap_audit:
+      sector_fade: 0.21  # Industrials
+      company_fade_adj: better
+      company_fade_rationale: Public safety lock-in + SaaS transition = above-sector durability
+
+  pdd:
+    name: PDD Holdings Inc.
+    ticker: PDD
+    status: active
+    weight_approx: 1-2
+    stage: growth
+    verdict: HOLD
+    base_irr: 12
+    note: "HOLD 1-2%. No adds until new data. Hard re-underwrite at Q1 2027 results (~May 2027)."
+    thesis_pillars:
+      - Pinduoduo — social commerce flywheel in China; agriculture supply chain moat
+      - Temu — hypergrowth international e-commerce; unit economics path unclear
+    break_signals:
+      - Online marketing revenue growth YoY negative for 2 consecutive quarters
+      - Chinese regulatory action restricting merchant subsidies or platform fees
+      - Temu profitability unit economics fail to show path to break-even by Q1 2027
+    add_signal: "Online marketing revenue re-acceleration above 8% YoY"
+    hard_reunderwrite: "Q1 2027 results (~May 2027)"
+    cap_audit:
+      sector_fade: 0.18  # Consumer Discretionary
+      company_fade_adj: worse
+      company_fade_rationale: Regulatory overhang + Temu uncertainty + geopolitical risk
+
+# ============================================================
+# WATCHLIST — ACTIVE DECISIONS
+# ============================================================
+
+watchlist:
+
+  waste_management:
+    name: Waste Management Inc.
+    ticker: WM
+    status: watchlist_active
+    verdict: WAIT
+    base_irr_current: 10
+    next_catalyst: "Q2 earnings 2026-07-28"
+    entry_triggers:
+      tranche_1: "<$205"
+      full_position: "$190-195"
+    reunderwrite_above: "$230"
+    thesis_pillars:
+      - Route density + landfill scarcity = local natural monopoly; pricing above CPI structural
+      - Healthcare (Stericycle) acquisition: synergy target $250M+ by 2027
+      - Recycling Commodity and Environmental Solutions — option on waste-as-resource
+    break_signals:
+      - Core price <4.5% for 2 consecutive quarters
+      - Price/cost spread <150bps for 2 consecutive quarters
+      - Healthcare synergy target cut below $250M
+      - Leverage not ≤3.0x by YE2026
+    strengthen_signals:
+      - Core price >5.5% sustained for 2 quarters
+      - Healthcare synergy target raised above $300M
+      - Volume turns positive YoY
+    cap_audit:
+      sector_fade: 0.21  # Industrials
+      company_fade_adj: better
+      company_fade_rationale: Route density + landfill scarcity = local natural monopoly with real pricing power
+
+  deutsche_boerse:
+    name: Deutsche Börse AG
+    ticker: DB1
+    status: watchlist_tier2
+    verdict: WAIT
+    entry_trigger: "€230-240"
+    next_catalyst: "H1 2026 results — 2026-07-22"
+    thesis_pillars:
+      - Exchange + clearing monopoly on German/European financial infrastructure
+      - Simcorp and ISS acquisitions — data/analytics recurring revenue growing
+      - TCI 5.15% stake (confirmed May 2026) — quality anchor investor
+    break_signals:
+      - EU SIU/MIP legislation forces clearing interoperability (structural moat crack)
+      - Data/analytics segment growth decelerates below 8% for 2 years
+      - TCI reduces stake below 3%
+      - Net revenue growth misses consensus by >5% for 2 consecutive quarters
+    cap_audit:
+      sector_fade: 0.22  # Software & Services
+      company_fade_adj: better
+      company_fade_rationale: Exchange network effects + clearing monopoly = above-sector durability
+
+  honeywell_aerospace:
+    name: Honeywell Aerospace Technologies (HONA)
+    ticker: HONA
+    status: watchlist_event_driven
+    verdict: WATCH
+    event: "Spin distribution from HON — 2026-06-29"
+    when_issued_ticker: HONAV
+    thesis_pillars:
+      - Pure-play aerospace — avionics, engines, aftermarket
+      - Post-spin forced-selling dislocation window = potential entry opportunity
+    watch_signals:
+      - Monitor HONAV when-issued price for dislocation vs. SOTP value
+      - Post-spin forced-selling pressure creating entry below intrinsic value
+      - Aftermarket revenue mix >60% (quality indicator for long-term durability)
+    pass_conditions:
+      - If HONA prices above SOTP fair value at spin — pass
+      - If management guides below 10% ROIC on aerospace segment — pass
+    cap_audit:
+      sector_fade: 0.21  # Industrials / Capital Goods
+      company_fade_adj: better
+      company_fade_rationale: Avionics certification moat + aftermarket lock-in
+
+  fico:
+    name: Fair Isaac Corporation
+    ticker: FICO
+    status: watchlist_monitor
+    verdict: HOLD_EXISTING
+    note: "Stressed but not broken. VantageScore threat monitored. No add."
+    thesis_pillars:
+      - FICO score — de facto standard in US mortgage underwriting; regulatory embeddedness
+      - Software segment (platform) growing and shifting to SaaS
+    break_signals:
+      - VantageScore achieves >10% lender adoption in conforming mortgage market
+      - FHFA mandates VantageScore equivalence for GSE-backed loans (materialised?)
+      - B2B software segment growth falls below 10%
+    cap_audit:
+      sector_fade: 0.22  # Software & Services
+      company_fade_adj: better
+      company_fade_rationale: Regulatory embeddedness of FICO score = extraordinary moat durability
+
+# ============================================================
+# EXCLUDED / EXITED
+# ============================================================
+
+excluded:
+  novo_nordisk:
+    status: exited
+    exit_date: "June 2026"
+    reason: "Superseded hold-to-CMD plan; thesis break on GLP-1 competitive dynamics"
+
+  unilever:
+    status: exited
+    exit_date: "April 2026"
+    reason: "McCormick RMT thesis break"
+
+  costar:
+    status: exited
+    exit_date: "June 2026"
+    reason: "Thesis broken"
+
+  lam_research:
+    status: trim_candidate
+    note: "Above-hurdle only in bull case. Trim on strength."
+
+  payos:
+    status: discontinued
+    exit_date: "June 2026"
+    reason: "Fintech venture discontinued"
+
+  coloplast:
+    status: firm_pass
+    reason: "New CEO quality concern (Dan feedback, March 2026)"
+
+  ubiquiti:
+    status: pass
+    reason: "Sub-hurdle base IRR. WATCH/no-position."
